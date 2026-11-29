@@ -30,7 +30,9 @@ The project is being developed in multiple phases, beginning with backend develo
 | Git & GitHub | Version control and collaboration |
 | Postman | API development and testing |
 | Jira | Project management |
-| React | Frontend development (Part 2) |
+| React + Vite | Frontend development (Part 2) |
+| Material UI (MUI) | UI components and theme |
+| React Router | Page navigation |
 
 ## Project Development Phases
 
@@ -62,6 +64,24 @@ The project is being developed in multiple phases, beginning with backend develo
 - Ensure the video has clear audio and screen resolution so that the application and code are easy to view.
 - Publish the demonstration video on YouTube or another supported streaming platform and provide the video link.
 
+## Running the project locally
+
+```bash
+# 1. API
+yarn server:install
+cp server/.env.example server/.env      # then fill MONGODB_URI and JWT_SECRET
+yarn server:seed                        # loads categories, products, users and orders
+yarn server:dev                         # http://localhost:3000/api
+
+# 2. Client (new terminal)
+yarn client:install
+cp client/.env.example client/.env
+yarn client:dev                         # http://localhost:5173
+```
+
+Demo accounts (from `seed.js`): `admin@floralstudio.test / admin@1234` (admin) and `amir@example.com / amir@1234` (customer).
+See `docs/PART2_GUIDE.md` for the client structure, Git workflow and Jira backlog.
+
 ## Team Collaboration
 
 Our team uses the following tools to coordinate development:
@@ -74,7 +94,7 @@ All team members will contribute to the development process and collaborate thro
 
 ## Project Status
 
-**Status:** Initial Setup – In Progress
+**Status:** Part 2 – Frontend / Backend integration in progress
 
 This repository is currently being prepared for the first project release. Development features and implementation details will be updated as the project progresses.
 
