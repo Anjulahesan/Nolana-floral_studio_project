@@ -29,7 +29,7 @@ export default function Home() {
             <Button component={RouterLink} to="/categories" variant="outlined" size="large">Browse categories</Button>
           </Stack>
         </Box>
-        <Box component="img" src="/logo.svg" alt="Nolana Floral Studio logo" sx={{ width: 220, height: 220, display: { xs: "none", md: "block" } }} />
+        <Box component="img" src="/Nolana_Logo.png" alt="Nolana Floral Studio logo" sx={{ width: 220, height: 220, display: { xs: "none", md: "block" } }} />
       </Box>
 
       {/* Categories */}

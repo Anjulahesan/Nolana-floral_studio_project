@@ -5,7 +5,7 @@ import {
 } from "@mui/material";
 import AddIcon from "@mui/icons-material/Add";
 import EditIcon from "@mui/icons-material/Edit";
-import DeleteOutlineIcon from "@mui/icons-material/DeleteOutline";
+import DeleteOutlineIcon from "@mui/icons-material/DeleteOutlineOutlined";
 import useFetch from "../lib/useFetch";
 import { createCategory, deleteCategory, listCategories, updateCategory } from "./api-category";
 import { Async } from "../core/Loading";

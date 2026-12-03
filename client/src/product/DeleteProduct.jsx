@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { IconButton, Tooltip } from "@mui/material";
-import DeleteOutlineIcon from "@mui/icons-material/DeleteOutline";
+import DeleteOutlineIcon from "@mui/icons-material/DeleteOutlineOutlined";
 import ConfirmDialog from "../core/ConfirmDialog";
 import { deleteProduct } from "./api-product";
 import { useNotify } from "../core/Notify";

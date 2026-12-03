@@ -68,7 +68,7 @@ export default function Menu() {
       <Container maxWidth="lg">
         <Toolbar disableGutters sx={{ gap: 1 }}>
           <Box component={RouterLink} to="/" sx={{ display: "flex", alignItems: "center", gap: 1, textDecoration: "none", color: "text.primary", mr: 1 }}>
-            <Box component="img" src="/logo.svg" alt="Nolana logo" sx={{ width: 36, height: 36 }} />
+            <Box component="img" src="/Nolana_Logo.png" alt="Nolana logo" sx={{ width: 36, height: 36 }} />
             <Typography variant="h6" sx={{ fontFamily: '"Playfair Display", serif', display: { xs: "none", sm: "block" } }}>
               Nolana Floral Studio
             </Typography>
