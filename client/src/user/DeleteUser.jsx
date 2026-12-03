@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Button, IconButton, Tooltip } from "@mui/material";
-import DeleteOutlineIcon from "@mui/icons-material/DeleteOutline";
+import DeleteOutlineIcon from "@mui/icons-material/DeleteOutlineOutlined";
 import ConfirmDialog from "../core/ConfirmDialog";
 import { deleteUser } from "./api-user";
 import { useAuth } from "../auth/AuthContext";
