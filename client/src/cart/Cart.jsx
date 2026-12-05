@@ -30,7 +30,7 @@ export default function Cart() {
     <Box>
       <PageHeader title="Your cart" action={<Button color="inherit" onClick={clear}>Clear cart</Button>} />
       <Grid container spacing={4}>
-        <Grid item xs={12} md={8}>
+        <Grid size={{ xs: 12, md: 8 }}>
           <Stack spacing={2}>
             {items.map((line) => {
               const key = lineKey(line);
@@ -54,7 +54,7 @@ export default function Cart() {
           </Stack>
         </Grid>
 
-        <Grid item xs={12} md={4}>
+        <Grid size={{ xs: 12, md: 4 }}>
           <Paper variant="outlined" sx={{ p: 3, position: "sticky", top: 90 }}>
             <Typography variant="h6" gutterBottom>Order summary</Typography>
             <Stack spacing={1}>
@@ -75,7 +75,7 @@ export default function Cart() {
 
 function Row({ label, value, bold }) {
   return (
-    <Stack direction="row" justifyContent="space-between">
+    <Stack direction="row" sx={{ justifyContent: "space-between" }}>
       <Typography fontWeight={bold ? 700 : 400}>{label}</Typography>
       <Typography fontWeight={bold ? 700 : 400}>{value}</Typography>
     </Stack>

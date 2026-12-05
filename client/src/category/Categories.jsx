@@ -21,7 +21,7 @@ export default function Categories() {
       <Async loading={loading} error={error}>
         <Grid container spacing={3}>
           {cats.filter((c) => c.isActive).map((c, i) => (
-            <Grid item xs={12} sm={6} key={c._id}>
+            <Grid size={{ xs: 12, sm: 6 }} key={c._id}>
               <Card sx={{ bgcolor: TINTS[i % TINTS.length], borderColor: "transparent" }}>
                 <CardActionArea component={RouterLink} to={`/shop/${c.slug}`} sx={{ p: 1 }}>
                   <CardContent sx={{ display: "flex", gap: 3, alignItems: "center" }}>

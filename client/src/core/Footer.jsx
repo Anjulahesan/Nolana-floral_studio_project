@@ -5,12 +5,12 @@ export default function Footer() {
   return (
     <Box component="footer" sx={{ mt: 8, py: 4, borderTop: 1, borderColor: "divider", bgcolor: "#fff" }}>
       <Container maxWidth="lg">
-        <Stack direction={{ xs: "column", sm: "row" }} justifyContent="space-between" spacing={2}>
+        <Stack direction={{ xs: "column", sm: "row" }} sx={{ justifyContent: "space-between" }} spacing={2}>
           <Box>
             <Typography variant="h6" sx={{ fontFamily: '"Playfair Display", serif' }}>Nolana Floral Studio</Typography>
             <Typography variant="body2" color="text.secondary">Fresh flowers, delivered across Toronto.</Typography>
           </Box>
-          <Stack direction="row" spacing={3} alignItems="center">
+          <Stack direction="row" spacing={3} sx={{ alignItems: "center" }}>
             <Link component={RouterLink} to="/shop" color="text.secondary" underline="hover">Shop</Link>
             <Link component={RouterLink} to="/categories" color="text.secondary" underline="hover">Categories</Link>
             <Link component={RouterLink} to="/account" color="text.secondary" underline="hover">My account</Link>

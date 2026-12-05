@@ -68,7 +68,7 @@ export default function ProductForm({ initial, categories, submitLabel, onSubmit
             {v.sizes.map((s, i) => (
               <Stack key={i} direction="row" spacing={1.5}>
                 <TextField label="Size label" value={s.label} onChange={(e) => setSize(i, "label", e.target.value)} required sx={{ flex: 2 }} />
-                <TextField label="Price (CAD)" type="number" inputProps={{ min: 0, step: "0.01" }} value={s.price} onChange={(e) => setSize(i, "price", e.target.value)} required sx={{ flex: 1 }} />
+                <TextField label="Price (CAD)" type="number" slotProps={{ htmlInput: { min: 0, step: "0.01" } }} value={s.price} onChange={(e) => setSize(i, "price", e.target.value)} required sx={{ flex: 1 }} />
                 <IconButton aria-label="Remove size" disabled={v.sizes.length === 1} onClick={() => setV({ ...v, sizes: v.sizes.filter((_, idx) => idx !== i) })}>
                   <DeleteOutlineIcon />
                 </IconButton>

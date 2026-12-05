@@ -14,7 +14,7 @@ export default function OrderSummary({ order }) {
       </Stack>
 
       <Grid container spacing={3}>
-        <Grid item xs={12} md={6}>
+        <Grid size={{ xs: 12, md: 6 }}>
           <Paper variant="outlined" sx={{ p: 2.5, height: "100%" }}>
             <Typography variant="subtitle2" color="text.secondary" gutterBottom>DELIVERY</Typography>
             <Typography fontWeight={600}>{d.recipientName}</Typography>
@@ -23,7 +23,7 @@ export default function OrderSummary({ order }) {
             <Typography variant="body2" sx={{ mt: 1 }}>{shortDate(d.date)} · {d.timeSlot || "Any time"}</Typography>
           </Paper>
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid size={{ xs: 12, md: 6 }}>
           <Paper variant="outlined" sx={{ p: 2.5, height: "100%" }}>
             <Typography variant="subtitle2" color="text.secondary" gutterBottom>PAYMENT & MESSAGE</Typography>
             <Typography variant="body2">Method: {method}</Typography>

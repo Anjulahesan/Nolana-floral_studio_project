@@ -17,7 +17,7 @@ export default function ProductCard({ product }) {
         </CardContent>
       </CardActionArea>
       <Box sx={{ px: 2, pb: 2 }}>
-        <Stack direction="row" justifyContent="space-between" alignItems="center">
+        <Stack direction="row" sx={{ justifyContent: "space-between", alignItems: "center" }}>
           <Typography fontWeight={600} color="primary">
             {product.sizes?.length > 1 ? "From " : ""}{money(fromPrice(product))}
           </Typography>

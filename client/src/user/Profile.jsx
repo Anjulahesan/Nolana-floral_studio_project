@@ -16,7 +16,7 @@ export default function Profile() {
   return (
     <Stack spacing={3} sx={{ maxWidth: 720 }}>
       <Paper variant="outlined" sx={{ p: 3 }}>
-        <Stack direction="row" justifyContent="space-between" alignItems="center" sx={{ mb: 2 }}>
+        <Stack direction="row" sx={{ justifyContent: "space-between", alignItems: "center", mb: 2 }}>
           <Typography variant="h6">Profile</Typography>
           {!editing && <Button onClick={() => setEditing(true)}>Edit</Button>}
         </Stack>
@@ -28,7 +28,7 @@ export default function Profile() {
             <Info label="Last name" value={user.lname || "-"} />
             <Info label="Email" value={user.email} />
             <Info label="Member since" value={shortDate(user.createdAt)} />
-            <Grid item xs={12}><Chip size="small" label={user.role === "admin" ? "Administrator" : "Customer"} color={user.role === "admin" ? "primary" : "default"} /></Grid>
+            <Grid size={{ xs: 12 }}><Chip size="small" label={user.role === "admin" ? "Administrator" : "Customer"} color={user.role === "admin" ? "primary" : "default"} /></Grid>
           </Grid>
         )}
       </Paper>
@@ -48,7 +48,7 @@ export default function Profile() {
 
 function Info({ label, value }) {
   return (
-    <Grid item xs={12} sm={6}>
+    <Grid size={{ xs: 12, sm: 6 }}>
       <Typography variant="caption" color="text.secondary">{label}</Typography>
       <Typography>{value}</Typography>
     </Grid>
@@ -82,8 +82,8 @@ function EditProfile({ onDone }) {
       <Stack spacing={2}>
         {error && <Alert severity="error">{error}</Alert>}
         <Grid container spacing={2}>
-          <Grid item xs={12} sm={6}><TextField label="First name" value={v.fname} onChange={(e) => setV({ ...v, fname: e.target.value })} required fullWidth /></Grid>
-          <Grid item xs={12} sm={6}><TextField label="Last name" value={v.lname} onChange={(e) => setV({ ...v, lname: e.target.value })} fullWidth /></Grid>
+          <Grid size={{ xs: 12, sm: 6 }}><TextField label="First name" value={v.fname} onChange={(e) => setV({ ...v, fname: e.target.value })} required fullWidth /></Grid>
+          <Grid size={{ xs: 12, sm: 6 }}><TextField label="Last name" value={v.lname} onChange={(e) => setV({ ...v, lname: e.target.value })} fullWidth /></Grid>
         </Grid>
         <TextField label="Email" type="email" value={v.email} onChange={(e) => setV({ ...v, email: e.target.value })} required fullWidth />
         <Box>

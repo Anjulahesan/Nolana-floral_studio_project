@@ -44,7 +44,7 @@ export default function Products() {
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           fullWidth
-          InputProps={{ startAdornment: <InputAdornment position="start"><SearchIcon fontSize="small" /></InputAdornment> }}
+          slotProps={{ input: { startAdornment: <InputAdornment position="start"><SearchIcon fontSize="small" /></InputAdornment> } }}
         />
         <TextField select label="Occasion" value={occasion} onChange={(e) => setOccasion(e.target.value)} sx={{ minWidth: 200 }}>
           <MenuItem value="">Any occasion</MenuItem>
@@ -58,7 +58,7 @@ export default function Products() {
         ) : (
           <Grid container spacing={3}>
             {visible.map((p) => (
-              <Grid item xs={12} sm={6} md={4} lg={3} key={p._id}><ProductCard product={p} /></Grid>
+              <Grid size={{ xs: 12, sm: 6 }} md={4} lg={3} key={p._id}><ProductCard product={p} /></Grid>
             ))}
           </Grid>
         )}

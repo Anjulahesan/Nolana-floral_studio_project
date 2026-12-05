@@ -51,10 +51,10 @@ export default function Signup() {
           <Stack spacing={2}>
             {error && <Alert severity="error">{error}</Alert>}
             <Grid container spacing={2}>
-              <Grid item xs={12} sm={6}>
+              <Grid size={{ xs: 12, sm: 6 }}>
                 <TextField label="First name" name="fname" value={values.fname} onChange={handleChange} required fullWidth />
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid size={{ xs: 12, sm: 6 }}>
                 <TextField label="Last name" name="lname" value={values.lname} onChange={handleChange} fullWidth />
               </Grid>
             </Grid>
