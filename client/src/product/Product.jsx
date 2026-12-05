@@ -47,10 +47,10 @@ function ProductDetail({ product }) {
       </Breadcrumbs>
 
       <Grid container spacing={4}>
-        <Grid item xs={12} md={6}>
+        <Grid size={{ xs: 12, md: 6 }}>
           <Paper variant="outlined" sx={{ overflow: "hidden" }}><ProductImage product={product} height={420} /></Paper>
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid size={{ xs: 12, md: 6 }}>
           <Typography variant="h3" sx={{ fontSize: { xs: 30, md: 40 } }}>{product.name}</Typography>
           <Typography variant="h5" color="primary" sx={{ my: 1.5 }}>{money(selected?.price)}</Typography>
           <Typography color="text.secondary" sx={{ mb: 3 }}>{product.description}</Typography>

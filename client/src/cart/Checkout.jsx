@@ -71,14 +71,14 @@ export default function Checkout() {
       <PageHeader title="Checkout" subtitle="Tell us where and when to deliver" />
       <form onSubmit={submit}>
         <Grid container spacing={4}>
-          <Grid item xs={12} md={8}>
+          <Grid size={{ xs: 12, md: 8 }}>
             <Paper variant="outlined" sx={{ p: 3 }}>
               <Stack spacing={2.5}>
                 {error && <Alert severity="error">{error}</Alert>}
                 <Typography variant="h6">Recipient</Typography>
                 <Grid container spacing={2}>
-                  <Grid item xs={12} sm={6}><TextField label="Recipient name" name="recipientName" value={v.recipientName} onChange={set} required fullWidth /></Grid>
-                  <Grid item xs={12} sm={6}><TextField label="Recipient phone" name="recipientPhone" value={v.recipientPhone} onChange={set} required fullWidth /></Grid>
+                  <Grid size={{ xs: 12, sm: 6 }}><TextField label="Recipient name" name="recipientName" value={v.recipientName} onChange={set} required fullWidth /></Grid>
+                  <Grid size={{ xs: 12, sm: 6 }}><TextField label="Recipient phone" name="recipientPhone" value={v.recipientPhone} onChange={set} required fullWidth /></Grid>
                 </Grid>
 
                 <Typography variant="h6">Delivery address</Typography>
@@ -89,14 +89,14 @@ export default function Checkout() {
                 )}
                 <TextField label="Address line 1" name="line1" value={v.line1} onChange={set} required fullWidth />
                 <Grid container spacing={2}>
-                  <Grid item xs={12} sm={6}><TextField label="Address line 2 (optional)" name="line2" value={v.line2} onChange={set} fullWidth /></Grid>
-                  <Grid item xs={12} sm={6}><TextField label="City" name="city" value={v.city} onChange={set} required fullWidth /></Grid>
+                  <Grid size={{ xs: 12, sm: 6 }}><TextField label="Address line 2 (optional)" name="line2" value={v.line2} onChange={set} fullWidth /></Grid>
+                  <Grid size={{ xs: 12, sm: 6 }}><TextField label="City" name="city" value={v.city} onChange={set} required fullWidth /></Grid>
                 </Grid>
 
                 <Typography variant="h6">Delivery time</Typography>
                 <Grid container spacing={2}>
-                  <Grid item xs={12} sm={6}><TextField label="Date" name="date" type="date" value={v.date} onChange={set} inputProps={{ min: tomorrowISO() }} InputLabelProps={{ shrink: true }} required fullWidth /></Grid>
-                  <Grid item xs={12} sm={6}>
+                  <Grid size={{ xs: 12, sm: 6 }}><TextField label="Date" name="date" type="date" value={v.date} onChange={set} slotProps={{ htmlInput: { min: tomorrowISO() }, inputLabel: { shrink: true } }} required fullWidth /></Grid>
+                  <Grid size={{ xs: 12, sm: 6 }}>
                     <TextField select label="Time slot" name="timeSlot" value={v.timeSlot} onChange={set} fullWidth>
                       {TIME_SLOTS.map((t) => <MenuItem key={t} value={t}>{t}</MenuItem>)}
                     </TextField>
@@ -104,7 +104,7 @@ export default function Checkout() {
                 </Grid>
 
                 <Typography variant="h6">Extras</Typography>
-                <TextField label="Card message (optional)" name="cardMessage" value={v.cardMessage} onChange={set} inputProps={{ maxLength: 300 }} helperText={`${v.cardMessage.length}/300`} multiline minRows={2} fullWidth />
+                <TextField label="Card message (optional)" name="cardMessage" value={v.cardMessage} onChange={set} slotProps={{ htmlInput: { maxLength: 300 } }} helperText={`${v.cardMessage.length}/300`} multiline minRows={2} fullWidth />
                 <TextField select label="Payment method" name="method" value={v.method} onChange={set} fullWidth>
                   {PAYMENT_METHODS.map((m) => <MenuItem key={m.value} value={m.value}>{m.label}</MenuItem>)}
                 </TextField>
@@ -112,21 +112,21 @@ export default function Checkout() {
             </Paper>
           </Grid>
 
-          <Grid item xs={12} md={4}>
+          <Grid size={{ xs: 12, md: 4 }}>
             <Paper variant="outlined" sx={{ p: 3, position: "sticky", top: 90 }}>
               <Typography variant="h6" gutterBottom>Your order</Typography>
               <Stack spacing={1}>
                 {items.map((l) => (
-                  <Stack key={`${l.productId}${l.size}`} direction="row" justifyContent="space-between" spacing={2}>
+                  <Stack key={`${l.productId}${l.size}`} direction="row" sx={{ justifyContent: "space-between" }} spacing={2}>
                     <Typography variant="body2">{l.qty} x {l.name} <Typography component="span" variant="body2" color="text.secondary">({l.size})</Typography></Typography>
                     <Typography variant="body2">{money(l.price * l.qty)}</Typography>
                   </Stack>
                 ))}
                 <Divider />
-                <Stack direction="row" justifyContent="space-between"><Typography>Subtotal</Typography><Typography>{money(subtotal)}</Typography></Stack>
-                <Stack direction="row" justifyContent="space-between"><Typography>Delivery</Typography><Typography>{deliveryFee === 0 ? "Free" : money(deliveryFee)}</Typography></Stack>
+                <Stack direction="row" sx={{ justifyContent: "space-between" }}><Typography>Subtotal</Typography><Typography>{money(subtotal)}</Typography></Stack>
+                <Stack direction="row" sx={{ justifyContent: "space-between" }}><Typography>Delivery</Typography><Typography>{deliveryFee === 0 ? "Free" : money(deliveryFee)}</Typography></Stack>
                 <Divider />
-                <Stack direction="row" justifyContent="space-between"><Typography fontWeight={700}>Total</Typography><Typography fontWeight={700}>{money(total)}</Typography></Stack>
+                <Stack direction="row" sx={{ justifyContent: "space-between" }}><Typography fontWeight={700}>Total</Typography><Typography fontWeight={700}>{money(total)}</Typography></Stack>
               </Stack>
               <Button type="submit" variant="contained" size="large" fullWidth sx={{ mt: 3 }} disabled={busy}>{busy ? "Placing order..." : "Place order"}</Button>
             </Paper>

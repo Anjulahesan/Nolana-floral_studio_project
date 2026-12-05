@@ -30,7 +30,7 @@ export default function Reports() {
       <Async loading={loading} error={error}>
         <Grid container spacing={3}>
           {stats.map((s) => (
-            <Grid item xs={6} md={3} key={s.label}>
+            <Grid size={{ xs: 6, md: 3 }} key={s.label}>
               <Card><CardContent>
                 <Typography variant="body2" color="text.secondary">{s.label}</Typography>
                 <Typography variant="h4" color="primary">{s.value}</Typography>
@@ -38,7 +38,7 @@ export default function Reports() {
             </Grid>
           ))}
 
-          <Grid item xs={12} md={6}>
+          <Grid size={{ xs: 12, md: 6 }}>
             <Paper variant="outlined" sx={{ p: 3, height: "100%" }}>
               <Typography variant="h6" gutterBottom>Orders by status</Typography>
               <Stack direction="row" spacing={1} flexWrap="wrap" sx={{ rowGap: 1 }}>
@@ -47,14 +47,14 @@ export default function Reports() {
             </Paper>
           </Grid>
 
-          <Grid item xs={12} md={6}>
+          <Grid size={{ xs: 12, md: 6 }}>
             <Paper variant="outlined" sx={{ p: 3, height: "100%" }}>
               <Typography variant="h6" gutterBottom>Top selling products</Typography>
               {top.length === 0 && <Typography color="text.secondary">No sales yet.</Typography>}
               <Stack spacing={2}>
                 {top.map((t) => (
                   <Box key={t._id}>
-                    <Stack direction="row" justifyContent="space-between"><Typography variant="body2">{t.name}</Typography><Typography variant="body2" fontWeight={600}>{t.sold} sold</Typography></Stack>
+                    <Stack direction="row" sx={{ justifyContent: "space-between" }}><Typography variant="body2">{t.name}</Typography><Typography variant="body2" fontWeight={600}>{t.sold} sold</Typography></Stack>
                     <LinearProgress variant="determinate" value={(t.sold / maxSold) * 100} sx={{ height: 8, borderRadius: 4 }} />
                   </Box>
                 ))}

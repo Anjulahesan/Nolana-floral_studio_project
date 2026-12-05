@@ -133,7 +133,7 @@ function EditOrderDialog({ order, onClose, onSaved }) {
                 </TextField>
               </Grid>
             </Grid>
-            <TextField label="Card message" name="cardMessage" value={v.cardMessage} onChange={set} inputProps={{ maxLength: 300 }} multiline minRows={2} fullWidth />
+            <TextField label="Card message" name="cardMessage" value={v.cardMessage} onChange={set} slotProps={{ htmlInput: { maxLength: 300 } }} multiline minRows={2} fullWidth />
             <Typography variant="caption" color="text.secondary">Items and prices cannot be changed here. Cancel the order and place a new one instead.</Typography>
           </Stack>
         </DialogContent>

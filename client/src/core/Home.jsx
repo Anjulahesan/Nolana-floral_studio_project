@@ -37,7 +37,7 @@ export default function Home() {
       <Async loading={cats.loading} error={cats.error}>
         <Grid container spacing={2} sx={{ mb: 7 }}>
           {(cats.data || []).filter((c) => c.isActive).map((c) => (
-            <Grid item xs={6} md={3} key={c._id}>
+            <Grid size={{ xs: 6, md: 3 }} key={c._id}>
               <Card>
                 <CardActionArea component={RouterLink} to={`/shop/${c.slug}`}>
                   <CardContent sx={{ textAlign: "center", py: 3 }}>
@@ -52,14 +52,14 @@ export default function Home() {
       </Async>
 
       {/* Product list (Read) */}
-      <Stack direction="row" justifyContent="space-between" alignItems="baseline" sx={{ mb: 3 }}>
+      <Stack direction="row" sx={{ justifyContent: "space-between", alignItems: "baseline", mb: 3 }}>
         <Typography variant="h4">Our flowers</Typography>
         <Button component={RouterLink} to="/shop">View all</Button>
       </Stack>
       <Async loading={prods.loading} error={prods.error}>
         <Grid container spacing={3}>
           {(prods.data || []).slice(0, 8).map((p) => (
-            <Grid item xs={12} sm={6} md={4} lg={3} key={p._id}><ProductCard product={p} /></Grid>
+            <Grid size={{ xs: 12, sm: 6, md: 4, lg: 3 }} key={p._id}><ProductCard product={p} /></Grid>
           ))}
         </Grid>
       </Async>
@@ -71,8 +71,8 @@ export default function Home() {
           { icon: <LocalShippingOutlinedIcon fontSize="large" color="secondary" />, title: "Delivery across Toronto", text: "Pick a date and time slot. Free delivery over $150." },
           { icon: <CardGiftcardIcon fontSize="large" color="secondary" />, title: "Add a personal note", text: "Every order can include a handwritten card message." },
         ].map((f) => (
-          <Grid item xs={12} md={4} key={f.title}>
-            <Stack direction="row" spacing={2} alignItems="flex-start">
+          <Grid size={{ xs: 12, md: 4 }} key={f.title}> 
+            <Stack direction="row" spacing={2} sx={{ alignItems: "flex-start" }}>
               {f.icon}
               <Box><Typography variant="h6">{f.title}</Typography><Typography color="text.secondary">{f.text}</Typography></Box>
             </Stack>
