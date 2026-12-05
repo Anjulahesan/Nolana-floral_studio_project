@@ -1,0 +1,361 @@
+{
+    "title": "Nolana E2E Test",
+    "selectorAttribute": "data Test",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 1341,
+            "height": 911,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "http://localhost:5173/",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/",
+                    "title": "Nolana Floral Studio"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "a.MuiButton-contained"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/div[1]/div/div/a[1]"
+                ],
+                [
+                    "pierce/a.MuiButton-contained"
+                ],
+                [
+                    "aria/Shop flowers"
+                ],
+                [
+                    "text/Shop flowers"
+                ]
+            ],
+            "offsetY": 32.5,
+            "offsetX": 105.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "main a:nth-of-type(2) > span"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/div[2]/a[2]/span"
+                ],
+                [
+                    "pierce/main a:nth-of-type(2) > span"
+                ],
+                [
+                    "aria/Bouquets",
+                    "aria/[role=\"generic\"]"
+                ]
+            ],
+            "offsetY": 11.734375,
+            "offsetX": 67.375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "main a:nth-of-type(3) > span"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/div[2]/a[3]/span"
+                ],
+                [
+                    "pierce/main a:nth-of-type(3) > span"
+                ],
+                [
+                    "aria/Custom",
+                    "aria/[role=\"generic\"]"
+                ],
+                [
+                    "text/Custom"
+                ]
+            ],
+            "offsetY": 15.734375,
+            "offsetX": 36.46875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.css-1t6c9ts > a.css-r1hkk-MuiButtonBase-root-MuiButton-root"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/header/div/div/div[1]/a[2]"
+                ],
+                [
+                    "pierce/div.css-1t6c9ts > a.css-r1hkk-MuiButtonBase-root-MuiButton-root"
+                ],
+                [
+                    "aria/[role=\"banner\"]",
+                    "aria/Categories"
+                ]
+            ],
+            "offsetY": 11.78125,
+            "offsetX": 65.96875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "main > div > div.MuiGrid-root > div:nth-of-type(1) p.MuiTypography-body2"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/div[2]/div[1]/div/a/div/div/p[2]"
+                ],
+                [
+                    "pierce/main > div > div.MuiGrid-root > div:nth-of-type(1) p.MuiTypography-body2"
+                ]
+            ],
+            "offsetY": 0.75,
+            "offsetX": 251.921875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.MuiCardContent-root"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/div[4]/div/div/a/div[2]"
+                ],
+                [
+                    "pierce/div.MuiCardContent-root"
+                ]
+            ],
+            "offsetY": 34.890625,
+            "offsetX": 377.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.MuiStack-root > button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/div/div[2]/div[2]/button"
+                ],
+                [
+                    "pierce/div.MuiStack-root > button"
+                ],
+                [
+                    "aria/​ Add to cart"
+                ],
+                [
+                    "text/Add to cart"
+                ]
+            ],
+            "offsetY": 39.5,
+            "offsetX": 99.8125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "[data-testid='ShoppingCartOutlinedIcon']"
+                ],
+                [
+                    "xpath///*[@data-testid=\"ShoppingCartOutlinedIcon\"]"
+                ],
+                [
+                    "pierce/[data-testid='ShoppingCartOutlinedIcon']"
+                ]
+            ],
+            "offsetY": 17.5,
+            "offsetX": 22.078125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "a.MuiButton-contained"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/div[2]/div[2]/div/a[1]"
+                ],
+                [
+                    "pierce/a.MuiButton-contained"
+                ],
+                [
+                    "aria/Checkout"
+                ],
+                [
+                    "text/Checkout"
+                ]
+            ],
+            "offsetY": 30.484375,
+            "offsetX": 159.34375
+        },
+        {
+            "type": "change",
+            "value": "test@example.com",
+            "selectors": [
+                [
+                    "#\\:rap\\:"
+                ],
+                [
+                    "xpath///*[@id=\":rap:\"]"
+                ],
+                [
+                    "pierce/#\\:rap\\:"
+                ],
+                [
+                    "aria/Email"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#\\:rar\\:"
+                ],
+                [
+                    "xpath///*[@id=\":rar:\"]"
+                ],
+                [
+                    "pierce/#\\:rar\\:"
+                ],
+                [
+                    "aria/Password"
+                ]
+            ],
+            "offsetY": 13,
+            "offsetX": 135.5
+        },
+        {
+            "type": "change",
+            "value": "test@",
+            "selectors": [
+                [
+                    "#\\:rar\\:"
+                ],
+                [
+                    "xpath///*[@id=\":rar:\"]"
+                ],
+                [
+                    "pierce/#\\:rar\\:"
+                ],
+                [
+                    "aria/Password"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "keyUp",
+            "key": "2",
+            "target": "main"
+        },
+        {
+            "type": "change",
+            "value": "test@123",
+            "selectors": [
+                [
+                    "#\\:rar\\:"
+                ],
+                [
+                    "xpath///*[@id=\":rar:\"]"
+                ],
+                [
+                    "pierce/#\\:rar\\:"
+                ],
+                [
+                    "aria/Password"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "main button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/div/form/div/button"
+                ],
+                [
+                    "pierce/main button"
+                ],
+                [
+                    "aria/Sign in"
+                ]
+            ],
+            "offsetY": 21.125,
+            "offsetX": 180.5,
+            "duration": 418.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "main button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/form/div/div[2]/div/button"
+                ],
+                [
+                    "pierce/main button"
+                ],
+                [
+                    "aria/Place order"
+                ],
+                [
+                    "text/Place order"
+                ]
+            ],
+            "offsetY": 19.859375,
+            "offsetX": 163.84375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "h6:nth-of-type(2)"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/main/div/form/div/div[1]/div/div/h6[2]"
+                ],
+                [
+                    "pierce/h6:nth-of-type(2)"
+                ],
+                [
+                    "aria/Delivery address"
+                ],
+                [
+                    "text/Delivery address"
+                ]
+            ],
+            "offsetY": 32.890625,
+            "offsetX": 521.5
+        }
+    ]
+}
