@@ -1,3 +1,4 @@
+const path = require("path");
 const express = require("express");
 const cors = require("cors");
 const helmet = require("helmet");
@@ -7,7 +8,11 @@ const { notFound, errorHandler } = require("./middleware/errorHandler");
 
 const app = express();
 
-app.use(helmet());
+app.use(
+  helmet({
+    contentSecurityPolicy: false,
+  })
+);
 
 const allowedOrigins = (process.env.CLIENT_URL || "")
   .split(",")
@@ -26,9 +31,18 @@ if (process.env.NODE_ENV !== "test") {
   app.use(morgan("dev"));
 }
 
-app.get("/", (req, res) => {
-  res.json({ message: "Welcome to Nolana Floral Studio API" });
-});
+if (process.env.NODE_ENV === "production") {
+  const clientDistPath = path.resolve(__dirname, "../../client/dist");
+  app.use(express.static(clientDistPath));
+
+  app.get(/^(?!\/api).*/, (req, res) => {
+    res.sendFile(path.join(clientDistPath, "index.html"));
+  });
+} else {
+  app.get("/", (req, res) => {
+    res.json({ message: "Welcome to Nolana Floral Studio API" });
+  });
+}
 
 app.use("/api", routes);
 
