@@ -32,7 +32,7 @@ exports.update = async (req, res) => {
     const fields = req.user.role === "admin" ? [...PROFILE_FIELDS, "role"] : PROFILE_FIELDS;
     const user = await User.findByIdAndUpdate(req.params.id, pick(req.body, fields), 
     {
-        retrunDocument: "after",
+        returnDocument: "after",
         runValidators: true,
     });
 
@@ -69,7 +69,7 @@ exports.removeContact = async (req, res) => {
     const user = await User.findByIdAndUpdate(
         req.params.id,
         { $pull: { contacts: { _id: req.params.contactId }}},
-        { retrunDocument: "after" }
+        { returnDocument: "after" }
     );
 
     if (!user) throw new HttpError(404, "User not found");
