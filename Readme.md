@@ -79,9 +79,6 @@ cp client/.env.example client/.env
 yarn client:dev                         # http://localhost:5173
 ```
 
-Demo accounts (from `seed.js`): `admin@floralstudio.test / admin@1234` (admin) and `amir@example.com / amir@1234` (customer).
-See `docs/PART2_GUIDE.md` for the client structure, Git workflow and Jira backlog.
-
 ## Team Collaboration
 
 Our team uses the following tools to coordinate development:
@@ -94,7 +91,7 @@ All team members will contribute to the development process and collaborate thro
 
 ## Project Status
 
-**Status:** Part 2 – Frontend / Backend integration in progress
+**Status:** Part 1 and 2 – Frontend / Backend Done
 
 This repository is currently being prepared for the first project release. Development features and implementation details will be updated as the project progresses.
 
