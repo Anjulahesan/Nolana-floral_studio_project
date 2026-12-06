@@ -70,7 +70,7 @@ The project is being developed in multiple phases, beginning with backend develo
 # 1. API
 yarn server:install
 cp server/.env.example server/.env      # then fill MONGODB_URI and JWT_SECRET
-yarn server:seed                        # loads categories, products, users and orders
+yarn server:seed                        # loads categories, products, users and orders (ONLY ONE TIME - It Overwrites)
 yarn server:dev                         # http://localhost:3000/api
 
 # 2. Client (new terminal)
